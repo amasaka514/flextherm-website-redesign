@@ -18,6 +18,11 @@ function arrange(t){
     const offset=((j-t+1.5)%3+3)%3-1.5;
     const distance=Math.abs(offset);
     const amount=Math.min(1,distance);
+    const story=stories[j];
+    story.style.visibility=distance<.96?'visible':'hidden';
+    story.style.opacity=Math.max(0,1-distance*2.03);
+    story.style.transform='translateX('+(offset*55)+'%) scale('+(1-.17*amount)+')';
+    story.querySelector('.specs').style.translate=(offset*12)+'% 0';
     const shrink=[1,.73,.81][j]-(.36*amount);
     const lateral=[495,535,525][j]*offset;
     const depth=amount*amount;
@@ -135,3 +140,105 @@ addEventListener('scroll',queueCamera,{passive:true});
 addEventListener('resize',queueCamera);
 motion.addEventListener('change',queueCamera);
 camera();
+
+// A moving displacement field refracts existing pixels. Neutral grey gives zero displacement.
+function installRefraction(){
+  const svg=rail.querySelector('svg');
+  const layer=svg.querySelector('.parallax');
+  const ns='http://www.w3.org/2000/svg';
+  const filter=document.createElementNS(ns,'filter');
+  const put=(node,attrs)=>{for(const [k,v] of Object.entries(attrs))node.setAttribute(k,v);return node};
+  const add=(type,attrs)=>filter.appendChild(put(document.createElementNS(ns,type),attrs));
+  put(filter,{id:'refract',filterUnits:'userSpaceOnUse',x:0,y:0,width:900,height:1200,'color-interpolation-filters':'sRGB'});
+  const field=document.createElement('canvas');
+  field.width=160;field.height=240;
+  const ctx=field.getContext('2d');
+  const pixels=ctx.createImageData(160,240);
+  for(let y=0;y<240;y++)for(let x=0;x<160;x++){
+    const at=4*(y*160+x),v=y*Math.PI/60;
+    const wave=x*.65+1.7*Math.sin(v*4+x*.25)+.55*Math.sin(x*.73-v*7);
+    pixels.data[at]=128+77*Math.sin(wave)+31*Math.cos(x*1.3-v*3);
+    pixels.data[at+1]=128+28*Math.cos(v*6+x*.3);
+    pixels.data[at+3]=255;
+  }
+  ctx.putImageData(pixels,0,0);
+  add('feImage',{href:field.toDataURL(),x:0,y:0,width:900,height:1200,preserveAspectRatio:'none',result:'air'});
+  const offset=add('feOffset',{in:'air',dy:0,result:'moving',height:600,width:900,x:0,y:0});
+  const shade=ctx.createLinearGradient(0,0,0,240);
+  [[0,1],[.3,1],[.54,.67],[.72,.08],[.83,.18],[.9,1],[1,1]].forEach(([p,a])=>shade.addColorStop(p,'rgba(128,128,128,'+a+')'));
+  ctx.clearRect(0,0,160,240);ctx.fillStyle=shade;ctx.fillRect(0,0,160,240);
+  add('feImage',{href:field.toDataURL(),x:0,y:0,width:900,height:600,preserveAspectRatio:'none',result:'strength'});
+  add('feComposite',{in:'strength',in2:'moving',operator:'over',result:'map'});
+  add('feDisplacementMap',{in:'SourceGraphic',in2:'map',scale:5.5,xChannelSelector:'R',yChannelSelector:'G'});
+  svg.querySelector('defs').append(filter);
+  let previous=0;
+  function tick(now){
+    if(!paused&&!motion.matches&&!hero.classList.contains('offscreen')){
+      if(now-previous>40){
+        offset.setAttribute('dy',-(now*.046%600));
+        if(!layer.hasAttribute('filter'))layer.setAttribute('filter','url(#refract)');
+        previous=now;
+      }
+    }else layer.removeAttribute('filter');
+    requestAnimationFrame(tick);
+  }
+  requestAnimationFrame(tick);
+}
+installRefraction();
+
+const bridge=document.querySelector('.bridge');
+const ignition=bridge.querySelector('button');
+const collection=document.getElementById('collection');
+const products=[...collection.querySelectorAll('article')];
+let journey, pendingLights=[];
+function stopGlide(){cancelAnimationFrame(journey)}
+for(const event of ['wheel','touchstart','keydown'])addEventListener(event,stopGlide,{passive:true});
+ignition.onclick=()=>{
+  stopGlide();
+  pendingLights.forEach(clearTimeout);
+  bridge.classList.remove('active');
+  products.forEach(p=>p.classList.remove('lit'));
+  void bridge.offsetWidth;
+  bridge.classList.add('active');
+  sendPulse();
+  const initial=scrollY,target=collection.getBoundingClientRect().top+initial+collection.querySelector("small").offsetTop-34;
+  const began=performance.now();
+  function glide(now){
+    const t=motion.matches?1:Math.max(0,Math.min(1,(now-began-180)/1150));
+    window.scrollTo(0,initial+(target-initial)*(.5-.5*Math.cos(t*Math.PI)));
+    if(t<1)journey=requestAnimationFrame(glide);
+  }
+  journey=requestAnimationFrame(glide);
+  const cols=document.body.classList.contains('mobile')?2:5;
+  pendingLights=products.map((product,i)=>{
+    const ripple=Math.abs(i%cols-(cols-1)/2)*115+Math.floor(i/cols)*170;
+    return setTimeout(()=>product.classList.add('lit'),motion.matches?0:850+ripple);
+  });
+};
+
+// Route the pulse to actual card centres, including the two-column layout.
+function sendPulse(){
+  collection.querySelector('.pulse')?.remove();
+  if(motion.matches)return;
+  const ns='http://www.w3.org/2000/svg';
+  const svg=document.createElementNS(ns,'svg');
+  svg.setAttribute('class','pulse');
+  svg.setAttribute('aria-hidden','true');
+  const box=collection.getBoundingClientRect();
+  const count=document.body.classList.contains('mobile')?2:5;
+  const centre=box.width/2;
+  const y=products[0].getBoundingClientRect().top-box.top-20;
+  const bend=innerWidth<701?25:46;
+  for(const product of products.slice(0,count)){
+    const card=product.getBoundingClientRect();
+    const x=card.left-box.left+card.width/2;
+    const dir=Math.sign(x-centre);
+    const path=document.createElementNS(ns,'path');
+    path.setAttribute('d','M'+centre+' 84 V'+(y-bend)+' l'+dir*bend+' '+bend+' H'+x+' v40');
+    path.setAttribute('pathLength','1');
+    path.style.animationDuration=(.72+Math.abs(x-centre)/box.width*.55)+'s';
+    svg.appendChild(path);
+  }
+  collection.appendChild(svg);
+  setTimeout(()=>svg.remove(),1700);
+}
