@@ -22,7 +22,7 @@ header nav{gap:52px;margin-left:-52px;font-size:16px}
 .switches{position:absolute;bottom:43px;left:7%;display:flex;gap:20px;align-items:center}
 .switches button{cursor:pointer;color:#b3a69f;background:transparent;border:0;display:flex;align-items:center;gap:10px;font:bold 13px Arial;padding:12px 0;letter-spacing:1px}
 .switches button[aria-pressed=true]{color:white}
-.switches span{width:34px;background:#64544a;height:2px;transition:none}
+.switches span{width:34px;background:#64544a;height:2px;transition:width .4s}
 .switches [aria-pressed=true] span{width:76px;background:#ff761a}
 .switches .pause{border:1px solid #796354;width:34px;height:34px;border-radius:50%;justify-content:center;color:white}
 .switches button:hover{color:#ff9140}
@@ -30,13 +30,13 @@ header nav{gap:52px;margin-left:-52px;font-size:16px}
 .parallax{transition:transform .65s ease-out;transform:translate(var(--dx,0px),var(--dy,0px))}
 .scene .film{filter:drop-shadow(0 3px 7px #ff5000);animation:floatFilm 4s ease-in-out infinite}
 .scene .hand{animation:reach 4s ease-in-out infinite}
-.scene .bed,.scene .mat{filter:drop-shadow(0 3px 6px #ce3a02);animation:radiate 3s ease-in-out infinite}
+.scene .bed,.scene .mat{animation:radiate 3s ease-in-out infinite}
 .scene .person,.scene .pets{transform-origin:bottom center;animation:breathe 4s ease-in-out infinite}
 .sparks circle{animation:rise 4.8s linear infinite}
 @keyframes rise{0%{opacity:0;transform:translateY(40px)}35%{opacity:.85}100%{opacity:0;transform:translateY(-125px)}}
-@keyframes floatFilm{50%{transform:translateY(-8px) rotate(-1.4deg)}}
+@keyframes floatFilm{50%{transform:translateY(-8px) rotate(-1.4deg);filter:drop-shadow(0 6px 16px #ff6b09)}}
 @keyframes reach{50%{transform:translate(4px,-9px) rotate(.6deg)}}
-@keyframes radiate{50%{opacity:.9}}
+@keyframes radiate{0%,100%{filter:drop-shadow(0 3px 6px #ce3a02)}50%{filter:drop-shadow(0 3px 17px #ff6200) brightness(1.15)}}
 @keyframes breathe{50%{transform:scaleY(1.014)}}
 .showcase.still *{animation-play-state:paused!important}
 #pet:target{outline:2px solid var(--heat);outline-offset:6px;scroll-margin:60px}
@@ -56,7 +56,7 @@ header nav{gap:52px;margin-left:-52px;font-size:16px}
 .slice0{--lift:6px}.slice1{--lift:0px}.slice2{--lift:-6px}.slice3{--lift:-13px;filter:drop-shadow(0 0 8px #ff7300)}
 
 @keyframes stack{50%{transform:translateY(var(--lift))}}
-@keyframes orbit{50%{opacity:.45}}
+@keyframes orbit{to{stroke-dashoffset:-1412}}
 
 .mobile .rail{width:100%;right:0;height:auto;top:308px}
 .mobile .stories{width:calc(100% - 40px)}
@@ -143,20 +143,20 @@ header nav{gap:52px;margin-left:-52px;font-size:16px}
 
 .bus{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
 .signal{stroke-dasharray:.095 1.1;animation:charge 3.3s linear infinite;filter:drop-shadow(0 0 5px #ff6000)}
-@keyframes charge{0%,100%{opacity:.25}50%{opacity:1}}
+@keyframes charge{from{stroke-dashoffset:-1}to{stroke-dashoffset:.195}}
 .ignition{position:relative;cursor:pointer;color:#ffc083;font:700 13px Arial;letter-spacing:2px;text-transform:uppercase;display:grid;justify-items:center;gap:20px;background:none;border:0;padding:12px;z-index:2}
-.chip{width:186px;display:block;filter:drop-shadow(0 0 19px #ff6c0059);transition:transform .36s ease-out}
-.ignition:hover .chip,.ignition:focus-visible .chip{transform:scale(1.04) brightness(1.12)}
+.chip{width:186px;display:block;filter:drop-shadow(0 0 19px #ff6c0059);transition:scale .4s,filter .4s}
+.ignition:hover .chip,.ignition:focus-visible .chip{scale:1.06;filter:drop-shadow(0 0 26px #ff610099) brightness(1.12)}
 
 .bridge.active .chip{animation:fire .96s ease-out}
 .bridge.active .signal{animation:charge .57s linear 2;stroke:#ffda77;stroke-width:3}
 
-@keyframes fire{25%{transform:scale(.96)}55%{transform:scale(1.06)}}
+@keyframes fire{25%{scale:.92;filter:brightness(1.8) drop-shadow(0 0 42px #ff7a13)}55%{scale:1.12;filter:brightness(1.3) drop-shadow(0 0 90px #ff6700)}}
 #collection{background:white;isolation:isolate}
-#collection article .prod{filter:grayscale(1);transition:none;position:relative}
+#collection article .prod{filter:grayscale(1);transition:filter .75s,background .85s,box-shadow .8s;position:relative}
 #collection article.lit .prod{filter:grayscale(0)}
 #collection article.lit .prod{animation:onbeat 1.25s ease-out}
-@keyframes onbeat{from{opacity:.72;transform:translateY(-3px)}to{opacity:1;transform:none}}
+@keyframes onbeat{0%{box-shadow:inset 0 0 0 2px #ff8628,0 0 32px #ff8e363d;background:#ffddba;transform:translateY(-5px)}100%{box-shadow:inset 0 0 0 transparent;transform:translateY(0)}}
 
 .mobile .chip{width:136px}
 .mobile .ignition{font-size:11px;gap:15px}
@@ -164,8 +164,8 @@ header nav{gap:52px;margin-left:-52px;font-size:16px}
 @media(prefers-reduced-motion:reduce){.bridge *,#collection *{transition:none!important;animation:none!important}}
 #collection{position:relative;overflow:visible}
 #collection .pulse{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;fill:none;stroke:#ff761a;stroke-width:2px;filter:drop-shadow(0 0 5px #ff8a1e)}
-.pulse path{animation:revealPath 1s .22s ease-in-out both}
-@keyframes revealPath{0%,100%{opacity:0}40%{opacity:1}}
+.pulse path{stroke-dasharray:.32 1.35;stroke-dashoffset:.33;animation:revealPath 1s .22s ease-in-out both}
+@keyframes revealPath{to{stroke-dashoffset:-1.05}}
 @media(max-width:950px){#collection .pulse{mask-image:linear-gradient(#000,transparent 32px,transparent 100px,#000 145px)}}
 .mobile #collection .pulse{mask-image:linear-gradient(#000,transparent 35px,transparent 100px,#000 120px)}
 #collection{padding-top:125px;background-image:linear-gradient(#fff7ef,white 150px)}
@@ -193,4 +193,7 @@ header nav{gap:52px;margin-left:-52px;font-size:16px}
    animation:chipHint 4.8s ease-in-out infinite;
  }
 }
-@keyframes chipHint{0%,64%,100%{opacity:.94}81%{opacity:1;transform:scale(1.025)}}
+@keyframes chipHint{
+ 0%,64%,100%{filter:brightness(.88) drop-shadow(0 9px 18px #64240138) drop-shadow(0 0 7px #ff760035)}
+ 81%{filter:brightness(1.28) drop-shadow(0 9px 18px #64240148) drop-shadow(0 0 25px #ff7900d9)}
+}
