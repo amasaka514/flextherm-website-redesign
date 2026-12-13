@@ -1,0 +1,1727 @@
+[
+  {
+    "path": "01_design/DESIGN_DIRECTION.md",
+    "bytes": 752,
+    "purpose": "设计方向及样式参数"
+  },
+  {
+    "path": "01_design/tokens.json",
+    "bytes": 858,
+    "purpose": "设计方向及样式参数"
+  },
+  {
+    "path": "02_assets/optimized/24.webp",
+    "bytes": 70112,
+    "purpose": "原站压缩配图"
+  },
+  {
+    "path": "02_assets/optimized/27.webp",
+    "bytes": 22970,
+    "purpose": "原站压缩配图"
+  },
+  {
+    "path": "02_assets/optimized/28.webp",
+    "bytes": 86850,
+    "purpose": "原站压缩配图"
+  },
+  {
+    "path": "02_assets/optimized/37.webp",
+    "bytes": 141794,
+    "purpose": "原站压缩配图"
+  },
+  {
+    "path": "02_assets/optimized/45.webp",
+    "bytes": 79904,
+    "purpose": "原站压缩配图"
+  },
+  {
+    "path": "02_assets/optimized/51.webp",
+    "bytes": 134644,
+    "purpose": "原站压缩配图"
+  },
+  {
+    "path": "02_assets/optimized/56.webp",
+    "bytes": 46246,
+    "purpose": "原站压缩配图"
+  },
+  {
+    "path": "02_assets/optimized/59.webp",
+    "bytes": 138998,
+    "purpose": "原站压缩配图"
+  },
+  {
+    "path": "02_assets/optimized/63.webp",
+    "bytes": 45292,
+    "purpose": "原站压缩配图"
+  },
+  {
+    "path": "02_assets/optimized/64.webp",
+    "bytes": 96300,
+    "purpose": "原站压缩配图"
+  },
+  {
+    "path": "02_assets/optimized/65.webp",
+    "bytes": 167228,
+    "purpose": "原站压缩配图"
+  },
+  {
+    "path": "02_assets/optimized/66.webp",
+    "bytes": 153186,
+    "purpose": "原站压缩配图"
+  },
+  {
+    "path": "02_assets/optimized/67.webp",
+    "bytes": 46328,
+    "purpose": "原站压缩配图"
+  },
+  {
+    "path": "02_assets/optimized/68.webp",
+    "bytes": 80970,
+    "purpose": "原站压缩配图"
+  },
+  {
+    "path": "02_assets/optimized/69.webp",
+    "bytes": 96362,
+    "purpose": "原站压缩配图"
+  },
+  {
+    "path": "02_assets/optimized/70.webp",
+    "bytes": 83360,
+    "purpose": "原站压缩配图"
+  },
+  {
+    "path": "02_assets/optimized/71.webp",
+    "bytes": 90186,
+    "purpose": "原站压缩配图"
+  },
+  {
+    "path": "02_assets/optimized/72.webp",
+    "bytes": 48338,
+    "purpose": "原站压缩配图"
+  },
+  {
+    "path": "02_assets/optimized/73.webp",
+    "bytes": 223712,
+    "purpose": "原站压缩配图"
+  },
+  {
+    "path": "02_assets/optimized/74.png",
+    "bytes": 2057825,
+    "purpose": "原站压缩配图"
+  },
+  {
+    "path": "02_assets/optimized/76.webp",
+    "bytes": 32508,
+    "purpose": "原站压缩配图"
+  },
+  {
+    "path": "02_assets/optimized/77.webp",
+    "bytes": 109376,
+    "purpose": "原站压缩配图"
+  },
+  {
+    "path": "02_assets/optimized/79.webp",
+    "bytes": 62664,
+    "purpose": "原站压缩配图"
+  },
+  {
+    "path": "02_assets/optimized/ABUIABACGAAg-9z4tAYokqGl4wUwnwk43As.webp",
+    "bytes": 91912,
+    "purpose": "原站压缩配图"
+  },
+  {
+    "path": "02_assets/optimized/ABUIABACGAAg-dz4tAYo0MabowYwogk43As.webp",
+    "bytes": 100372,
+    "purpose": "原站压缩配图"
+  },
+  {
+    "path": "02_assets/optimized/ABUIABACGAAg0Ku1yQYo5peAxQEw4wc4gAg.webp",
+    "bytes": 89638,
+    "purpose": "原站压缩配图"
+  },
+  {
+    "path": "02_assets/optimized/ABUIABACGAAg3b61yQYo2Ku7IzDoBzjoBw.webp",
+    "bytes": 77810,
+    "purpose": "原站压缩配图"
+  },
+  {
+    "path": "02_assets/optimized/ABUIABACGAAg3b61yQYo6KjEmAcw6Ac46Ac.webp",
+    "bytes": 49994,
+    "purpose": "原站压缩配图"
+  },
+  {
+    "path": "02_assets/optimized/ABUIABACGAAg3b61yQYo9vbg_gcw6Ac46Ac.webp",
+    "bytes": 17802,
+    "purpose": "原站压缩配图"
+  },
+  {
+    "path": "02_assets/optimized/ABUIABACGAAg3L61yQYot-e63gIw6Ac46Ac.webp",
+    "bytes": 56632,
+    "purpose": "原站压缩配图"
+  },
+  {
+    "path": "02_assets/optimized/ABUIABACGAAg4tH4tAYo-PX92gUwxgg4hgg.webp",
+    "bytes": 130016,
+    "purpose": "原站压缩配图"
+  },
+  {
+    "path": "02_assets/optimized/ABUIABACGAAg6tH4tAYouNfMmgcwiwk4wAg.webp",
+    "bytes": 72916,
+    "purpose": "原站压缩配图"
+  },
+  {
+    "path": "02_assets/optimized/ABUIABACGAAg7dH4tAYoltjWrQMwugs4ows.webp",
+    "bytes": 209258,
+    "purpose": "原站压缩配图"
+  },
+  {
+    "path": "02_assets/optimized/ABUIABACGAAg8NH4tAYohIq_uQYwrAI4rAI.webp",
+    "bytes": 33168,
+    "purpose": "原站压缩配图"
+  },
+  {
+    "path": "02_assets/optimized/ABUIABACGAAg97_x0wYo4KGRYDCACjiACg.webp",
+    "bytes": 47792,
+    "purpose": "原站压缩配图"
+  },
+  {
+    "path": "02_assets/optimized/ABUIABACGAAg9dH4tAYopPD-3gQw6Ac46Ac.webp",
+    "bytes": 78368,
+    "purpose": "原站压缩配图"
+  },
+  {
+    "path": "02_assets/optimized/ABUIABACGAAg9dWayQYoj6vzywUwzws43As.webp",
+    "bytes": 111154,
+    "purpose": "原站压缩配图"
+  },
+  {
+    "path": "02_assets/optimized/ABUIABACGAAg9dz4tAYoipaysgEwmgk43As.webp",
+    "bytes": 110150,
+    "purpose": "原站压缩配图"
+  },
+  {
+    "path": "02_assets/optimized/ABUIABACGAAg_9z4tAYohPaB4QcwzAg42As.webp",
+    "bytes": 123370,
+    "purpose": "原站压缩配图"
+  },
+  {
+    "path": "02_assets/optimized/ABUIABACGAAg_Nz4tAYosPnigwQwvAg4pAs.webp",
+    "bytes": 130204,
+    "purpose": "原站压缩配图"
+  },
+  {
+    "path": "02_assets/optimized/ABUIABACGAAgh6Hq0wYo1d7HDjDgCDjgCA.webp",
+    "bytes": 100794,
+    "purpose": "原站压缩配图"
+  },
+  {
+    "path": "02_assets/optimized/ABUIABACGAAghab8tAYovqGuvgQwygc42AQ.webp",
+    "bytes": 23974,
+    "purpose": "原站压缩配图"
+  },
+  {
+    "path": "02_assets/optimized/ABUIABACGAAghqb8tAYo0piv2wIwygc42AQ.webp",
+    "bytes": 66766,
+    "purpose": "原站压缩配图"
+  },
+  {
+    "path": "02_assets/optimized/ABUIABACGAAghqb8tAYo8uL54QIwygc42AQ.webp",
+    "bytes": 60638,
+    "purpose": "原站压缩配图"
+  },
+  {
+    "path": "02_assets/optimized/ABUIABACGAAghqb8tAYo9Ij67wYwygc4rAI.webp",
+    "bytes": 21316,
+    "purpose": "原站压缩配图"
+  },
+  {
+    "path": "02_assets/optimized/ABUIABACGAAghqb8tAYokNLx8QQwygc42AQ.webp",
+    "bytes": 48986,
+    "purpose": "原站压缩配图"
+  },
+  {
+    "path": "02_assets/optimized/ABUIABACGAAghqb8tAYouMzwtAQwygc42AQ.webp",
+    "bytes": 28726,
+    "purpose": "原站压缩配图"
+  },
+  {
+    "path": "02_assets/optimized/ABUIABACGAAgkd34tAYo-OTvygUwygc42AQ.webp",
+    "bytes": 62806,
+    "purpose": "原站压缩配图"
+  },
+  {
+    "path": "02_assets/optimized/ABUIABACGAAgkd34tAYomae83gIwygc4rAI.webp",
+    "bytes": 26300,
+    "purpose": "原站压缩配图"
+  },
+  {
+    "path": "02_assets/optimized/ABUIABACGAAgkd34tAYowImZlQIw6wc4yAI.webp",
+    "bytes": 35330,
+    "purpose": "原站压缩配图"
+  },
+  {
+    "path": "02_assets/optimized/ABUIABACGAAglb_VyQYo0LKXigMwtQo47gc.webp",
+    "bytes": 130364,
+    "purpose": "原站压缩配图"
+  },
+  {
+    "path": "02_assets/optimized/ABUIABACGAAgm7_VyQYot_e_swEwvAI4gQI.webp",
+    "bytes": 3354,
+    "purpose": "原站压缩配图"
+  },
+  {
+    "path": "02_assets/optimized/ABUIABACGAAgmrP8tAYostLuowcw3As4pAs.webp",
+    "bytes": 140194,
+    "purpose": "原站压缩配图"
+  },
+  {
+    "path": "02_assets/optimized/ABUIABACGAAgmu_3tAYozLX9kgEwkwI4gQE.webp",
+    "bytes": 4156,
+    "purpose": "原站压缩配图"
+  },
+  {
+    "path": "02_assets/optimized/ABUIABACGAAgn9L4tAYojPfOjAMwygc4rAI.webp",
+    "bytes": 37582,
+    "purpose": "原站压缩配图"
+  },
+  {
+    "path": "02_assets/optimized/ABUIABACGAAgnrP8tAYoq6--zgYw3As4qgs.webp",
+    "bytes": 226840,
+    "purpose": "原站压缩配图"
+  },
+  {
+    "path": "02_assets/optimized/ABUIABACGAAgobP8tAYolPqR6wQw3As43As.webp",
+    "bytes": 144480,
+    "purpose": "原站压缩配图"
+  },
+  {
+    "path": "02_assets/optimized/ABUIABACGAAgofj6yAYo5rXQ9wEwqhU4-ws.webp",
+    "bytes": 46696,
+    "purpose": "原站压缩配图"
+  },
+  {
+    "path": "02_assets/optimized/ABUIABACGAAgoNL4tAYo6OW6wQcwygc42AQ.webp",
+    "bytes": 56392,
+    "purpose": "原站压缩配图"
+  },
+  {
+    "path": "02_assets/optimized/ABUIABACGAAgp66UyQYokafjoQUwoAY4oAY.webp",
+    "bytes": 6662,
+    "purpose": "原站压缩配图"
+  },
+  {
+    "path": "02_assets/optimized/ABUIABACGAAgp7P8tAYohuHQOTDcCzjcCw.webp",
+    "bytes": 256878,
+    "purpose": "原站压缩配图"
+  },
+  {
+    "path": "02_assets/optimized/ABUIABACGAAgpd2ZyQYop4edvwUw2wI4wAM.webp",
+    "bytes": 32422,
+    "purpose": "原站压缩配图"
+  },
+  {
+    "path": "02_assets/optimized/ABUIABACGAAgpdaVyQYohtm0DjCqFTj-Cw.webp",
+    "bytes": 156630,
+    "purpose": "原站压缩配图"
+  },
+  {
+    "path": "02_assets/optimized/ABUIABACGAAgpLP8tAYowKT3ggQw3As43As.webp",
+    "bytes": 187966,
+    "purpose": "原站压缩配图"
+  },
+  {
+    "path": "02_assets/optimized/ABUIABACGAAgs8C1yQYo0KXTlgIwoAY4oAY.webp",
+    "bytes": 40754,
+    "purpose": "原站压缩配图"
+  },
+  {
+    "path": "02_assets/optimized/ABUIABACGAAgs8C1yQYo1fPdJTCgBjigBg.webp",
+    "bytes": 70230,
+    "purpose": "原站压缩配图"
+  },
+  {
+    "path": "02_assets/optimized/ABUIABACGAAgs8C1yQYoypX86QQwoAY4oAY.webp",
+    "bytes": 48652,
+    "purpose": "原站压缩配图"
+  },
+  {
+    "path": "02_assets/optimized/ABUIABACGAAgsbyUyQYo-_r7rQMwygc42AQ.webp",
+    "bytes": 68570,
+    "purpose": "原站压缩配图"
+  },
+  {
+    "path": "02_assets/optimized/ABUIABACGAAgsbyUyQYo0JXg6wMwygc42AQ.webp",
+    "bytes": 83318,
+    "purpose": "原站压缩配图"
+  },
+  {
+    "path": "02_assets/optimized/ABUIABACGAAgsbyUyQYo8unE8QMwygc42AQ.webp",
+    "bytes": 97214,
+    "purpose": "原站压缩配图"
+  },
+  {
+    "path": "02_assets/optimized/ABUIABACGAAgsbyUyQYowIKvmgUwygc42AQ.webp",
+    "bytes": 58366,
+    "purpose": "原站压缩配图"
+  },
+  {
+    "path": "02_assets/optimized/ABUIABACGAAgsbyUyQYowJfNwgIwygc42AQ.webp",
+    "bytes": 63380,
+    "purpose": "原站压缩配图"
+  },
+  {
+    "path": "02_assets/optimized/ABUIABACGAAgsLyUyQYo_Jmphgcwygc42AQ.webp",
+    "bytes": 82138,
+    "purpose": "原站压缩配图"
+  },
+  {
+    "path": "02_assets/optimized/ABUIABACGAAgtMaZyQYo8OezmgIwgBA4-wg.webp",
+    "bytes": 66604,
+    "purpose": "原站压缩配图"
+  },
+  {
+    "path": "02_assets/optimized/ABUIABACGAAgtMC1yQYokaio9wYwoAY4oAY.webp",
+    "bytes": 50724,
+    "purpose": "原站压缩配图"
+  },
+  {
+    "path": "02_assets/optimized/ABUIABACGAAgtqSVyQYo0t6ljgEwgBA4-wg.webp",
+    "bytes": 153540,
+    "purpose": "原站压缩配图"
+  },
+  {
+    "path": "02_assets/optimized/ABUIABACGAAgv7f8tAYogJeLhQYwsAk43As.webp",
+    "bytes": 100130,
+    "purpose": "原站压缩配图"
+  },
+  {
+    "path": "02_assets/optimized/ABUIABACGAAgv7f8tAYoqe-TpQQwsAk43As.webp",
+    "bytes": 107604,
+    "purpose": "原站压缩配图"
+  },
+  {
+    "path": "02_assets/optimized/ABUIABACGAAgwLf8tAYo6-DTfTCwCTjcCw.webp",
+    "bytes": 102090,
+    "purpose": "原站压缩配图"
+  },
+  {
+    "path": "02_assets/optimized/ABUIABACGAAgxMi1yQYo2cuL3wUw6Ac46Ac.webp",
+    "bytes": 77044,
+    "purpose": "原站压缩配图"
+  },
+  {
+    "path": "02_assets/optimized/ABUIABACGAAgxMi1yQYo3v7NiAYw6Ac46Ac.webp",
+    "bytes": 82512,
+    "purpose": "原站压缩配图"
+  },
+  {
+    "path": "02_assets/optimized/ABUIABACGAAgxMi1yQYo9u-_7wQw6Ac46Ac.webp",
+    "bytes": 87764,
+    "purpose": "原站压缩配图"
+  },
+  {
+    "path": "02_assets/optimized/ABUIABACGAAgxMi1yQYokomazgEw6Ac46Ac.webp",
+    "bytes": 68124,
+    "purpose": "原站压缩配图"
+  },
+  {
+    "path": "02_assets/optimized/ABUIABACGAAgxMi1yQYoueLXrQUw6Ac46Ac.webp",
+    "bytes": 103504,
+    "purpose": "原站压缩配图"
+  },
+  {
+    "path": "02_assets/optimized/ABUIABAEGAAg-Irm0wYopczhzQcw5gk45gk.webp",
+    "bytes": 108712,
+    "purpose": "原站压缩配图"
+  },
+  {
+    "path": "02_assets/optimized/ABUIABAEGAAg-LfL0wYo1oeJRjC2DTiUBw.webp",
+    "bytes": 101248,
+    "purpose": "原站压缩配图"
+  },
+  {
+    "path": "02_assets/optimized/ABUIABAEGAAg-sulyQYoxOO74QUwzgQ4-AE.webp",
+    "bytes": 34132,
+    "purpose": "原站压缩配图"
+  },
+  {
+    "path": "02_assets/optimized/ABUIABAEGAAg097q0wYooOnt4AEw7wo46wg.webp",
+    "bytes": 207256,
+    "purpose": "原站压缩配图"
+  },
+  {
+    "path": "02_assets/optimized/ABUIABAEGAAg0d7q0wYokL_VpgMw5gk45gk.webp",
+    "bytes": 289470,
+    "purpose": "原站压缩配图"
+  },
+  {
+    "path": "02_assets/optimized/ABUIABAEGAAg0POBtQYon4HjmAMwtQk41AQ.webp",
+    "bytes": 68286,
+    "purpose": "原站压缩配图"
+  },
+  {
+    "path": "02_assets/optimized/ABUIABAEGAAg0t7q0wYozrO3lAQw5gk45gk.webp",
+    "bytes": 198562,
+    "purpose": "原站压缩配图"
+  },
+  {
+    "path": "02_assets/optimized/ABUIABAEGAAg0ur4tAYosO-aNzDTCjirAg.webp",
+    "bytes": 30000,
+    "purpose": "原站压缩配图"
+  },
+  {
+    "path": "02_assets/optimized/ABUIABAEGAAg16XF0wYo8ciIuAYwgBQ4gBQ.png",
+    "bytes": 1997377,
+    "purpose": "原站压缩配图"
+  },
+  {
+    "path": "02_assets/optimized/ABUIABAEGAAg17Wx0wYogNjM6AUw5gk45gk.webp",
+    "bytes": 72022,
+    "purpose": "原站压缩配图"
+  },
+  {
+    "path": "02_assets/optimized/ABUIABAEGAAg17Wx0wYoqf7ugQYw5gk45gk.webp",
+    "bytes": 81498,
+    "purpose": "原站压缩配图"
+  },
+  {
+    "path": "02_assets/optimized/ABUIABAEGAAg1aK0yQYop8-9-AQwsAk4sAk.png",
+    "bytes": 36762,
+    "purpose": "原站压缩配图"
+  },
+  {
+    "path": "02_assets/optimized/ABUIABAEGAAg1N7q0wYowKOFowcw5gk45gk.webp",
+    "bytes": 284106,
+    "purpose": "原站压缩配图"
+  },
+  {
+    "path": "02_assets/optimized/ABUIABAEGAAg1NiZyQYoh8qFhQIwzwI4zwI.png",
+    "bytes": 64751,
+    "purpose": "原站压缩配图"
+  },
+  {
+    "path": "02_assets/optimized/ABUIABAEGAAg1NiZyQYooI-qxgIw9QI4kgQ.png",
+    "bytes": 159049,
+    "purpose": "原站压缩配图"
+  },
+  {
+    "path": "02_assets/optimized/ABUIABAEGAAg1NiZyQYour-9jgMw-gI4nwQ.png",
+    "bytes": 107518,
+    "purpose": "原站压缩配图"
+  },
+  {
+    "path": "02_assets/optimized/ABUIABAEGAAg1NiZyQYovti5_AUw8wI4kQQ.png",
+    "bytes": 138347,
+    "purpose": "原站压缩配图"
+  },
+  {
+    "path": "02_assets/optimized/ABUIABAEGAAg1rWx0wYolvqq2wIw5gk45gk.webp",
+    "bytes": 82790,
+    "purpose": "原站压缩配图"
+  },
+  {
+    "path": "02_assets/optimized/ABUIABAEGAAg1t7q0wYowMfxrQIw5gk45gk.webp",
+    "bytes": 224074,
+    "purpose": "原站压缩配图"
+  },
+  {
+    "path": "02_assets/optimized/ABUIABAEGAAg27Ox0wYogoffxgUw5gk45gk.webp",
+    "bytes": 134178,
+    "purpose": "原站压缩配图"
+  },
+  {
+    "path": "02_assets/optimized/ABUIABAEGAAg27Ox0wYoq7e_rAIw5gk45gk.webp",
+    "bytes": 103786,
+    "purpose": "原站压缩配图"
+  },
+  {
+    "path": "02_assets/optimized/ABUIABAEGAAg28Sx0wYoxs2CQTCAFDiAFA.webp",
+    "bytes": 72596,
+    "purpose": "原站压缩配图"
+  },
+  {
+    "path": "02_assets/optimized/ABUIABAEGAAg2bOx0wYo0o2qogQw5gk45gk.webp",
+    "bytes": 138842,
+    "purpose": "原站压缩配图"
+  },
+  {
+    "path": "02_assets/optimized/ABUIABAEGAAg2bWx0wYo_PuAgwEw5gk45gk.webp",
+    "bytes": 137952,
+    "purpose": "原站压缩配图"
+  },
+  {
+    "path": "02_assets/optimized/ABUIABAEGAAg2d7q0wYottnzzgYw_go44gg.webp",
+    "bytes": 203936,
+    "purpose": "原站压缩配图"
+  },
+  {
+    "path": "02_assets/optimized/ABUIABAEGAAg2LWx0wYokuzu7AUw5gk45gk.webp",
+    "bytes": 128630,
+    "purpose": "原站压缩配图"
+  },
+  {
+    "path": "02_assets/optimized/ABUIABAEGAAg2pLm0wYo_tmb-wMw5gk45gk.webp",
+    "bytes": 89286,
+    "purpose": "原站压缩配图"
+  },
+  {
+    "path": "02_assets/optimized/ABUIABAEGAAg2rOx0wYoqN2G_Qcw5gk45gk.webp",
+    "bytes": 63270,
+    "purpose": "原站压缩配图"
+  },
+  {
+    "path": "02_assets/optimized/ABUIABAEGAAg3520yQYo5Mnl3wIwsAk4sAk.png",
+    "bytes": 53860,
+    "purpose": "原站压缩配图"
+  },
+  {
+    "path": "02_assets/optimized/ABUIABAEGAAg37f8tAYo44vbxgQwuAs42AQ.webp",
+    "bytes": 41186,
+    "purpose": "原站压缩配图"
+  },
+  {
+    "path": "02_assets/optimized/ABUIABAEGAAg37f8tAYo4JrOtwIwuAs42AQ.webp",
+    "bytes": 64394,
+    "purpose": "原站压缩配图"
+  },
+  {
+    "path": "02_assets/optimized/ABUIABAEGAAg37f8tAYo6Nq7rwcwuAs42AQ.webp",
+    "bytes": 57334,
+    "purpose": "原站压缩配图"
+  },
+  {
+    "path": "02_assets/optimized/ABUIABAEGAAg37f8tAYoiJKq9wMwuAs42AQ.webp",
+    "bytes": 40282,
+    "purpose": "原站压缩配图"
+  },
+  {
+    "path": "02_assets/optimized/ABUIABAEGAAg37f8tAYojau3pAUwuAs42AQ.webp",
+    "bytes": 39958,
+    "purpose": "原站压缩配图"
+  },
+  {
+    "path": "02_assets/optimized/ABUIABAEGAAg37f8tAYopOWAlwYwuAs42AQ.webp",
+    "bytes": 45826,
+    "purpose": "原站压缩配图"
+  },
+  {
+    "path": "02_assets/optimized/ABUIABAEGAAg39mVyQYouMv43QEwvgI4vwM.webp",
+    "bytes": 7948,
+    "purpose": "原站压缩配图"
+  },
+  {
+    "path": "02_assets/optimized/ABUIABAEGAAg3aax0wYo_uXymwYw5gk45gk.webp",
+    "bytes": 110586,
+    "purpose": "原站压缩配图"
+  },
+  {
+    "path": "02_assets/optimized/ABUIABAEGAAg3Kax0wYouNKl0AEw5gk45gk.webp",
+    "bytes": 96540,
+    "purpose": "原站压缩配图"
+  },
+  {
+    "path": "02_assets/optimized/ABUIABAEGAAg3qax0wYo2dOq6wUw5gk45gk.webp",
+    "bytes": 79584,
+    "purpose": "原站压缩配图"
+  },
+  {
+    "path": "02_assets/optimized/ABUIABAEGAAg3qax0wYo6N2wiAcw5gk45gk.webp",
+    "bytes": 88278,
+    "purpose": "原站压缩配图"
+  },
+  {
+    "path": "02_assets/optimized/ABUIABAEGAAg3qax0wYon_aD6Qcw5gk45gk.webp",
+    "bytes": 96590,
+    "purpose": "原站压缩配图"
+  },
+  {
+    "path": "02_assets/optimized/ABUIABAEGAAg3r-R0wYompzN6gYw8AE4yAE.webp",
+    "bytes": 8104,
+    "purpose": "原站压缩配图"
+  },
+  {
+    "path": "02_assets/optimized/ABUIABAEGAAg3rf8tAYo8LDl_wIwuAs42AQ.webp",
+    "bytes": 41670,
+    "purpose": "原站压缩配图"
+  },
+  {
+    "path": "02_assets/optimized/ABUIABAEGAAg3rf8tAYogN3m3AYwuAs42AQ.webp",
+    "bytes": 68966,
+    "purpose": "原站压缩配图"
+  },
+  {
+    "path": "02_assets/optimized/ABUIABAEGAAg3rf8tAYompX_zgYwuAs42AQ.webp",
+    "bytes": 75442,
+    "purpose": "原站压缩配图"
+  },
+  {
+    "path": "02_assets/optimized/ABUIABAEGAAg3rf8tAYotMCdpgEwuAs42AQ.webp",
+    "bytes": 29504,
+    "purpose": "原站压缩配图"
+  },
+  {
+    "path": "02_assets/optimized/ABUIABAEGAAg3rf8tAYowN2DrwMwuAs42AQ.webp",
+    "bytes": 42558,
+    "purpose": "原站压缩配图"
+  },
+  {
+    "path": "02_assets/optimized/ABUIABAEGAAg3rf8tAYox6KWgAQwuAs42AQ.webp",
+    "bytes": 71730,
+    "purpose": "原站压缩配图"
+  },
+  {
+    "path": "02_assets/optimized/ABUIABAEGAAg3rf8tAYoxJSjmgcwuAs42AQ.webp",
+    "bytes": 55128,
+    "purpose": "原站压缩配图"
+  },
+  {
+    "path": "02_assets/optimized/ABUIABAEGAAg3rf8tAYozKS7sAUwuAs42AQ.webp",
+    "bytes": 56974,
+    "purpose": "原站压缩配图"
+  },
+  {
+    "path": "02_assets/optimized/ABUIABAEGAAg3rOx0wYo1ouZ_QYw5gk45gk.webp",
+    "bytes": 102426,
+    "purpose": "原站压缩配图"
+  },
+  {
+    "path": "02_assets/optimized/ABUIABAEGAAg44vm0wYol9-AugMw5gk45gk.webp",
+    "bytes": 174408,
+    "purpose": "原站压缩配图"
+  },
+  {
+    "path": "02_assets/optimized/ABUIABAEGAAg47vm0wYosJmkrAUw5gk45gk.webp",
+    "bytes": 128476,
+    "purpose": "原站压缩配图"
+  },
+  {
+    "path": "02_assets/optimized/ABUIABAEGAAg5eOfyQYoqNCU1wYwkAQ4rQM.webp",
+    "bytes": 28048,
+    "purpose": "原站压缩配图"
+  },
+  {
+    "path": "02_assets/optimized/ABUIABAEGAAg5I-q0wYorIXjjgcw5gk45gk.webp",
+    "bytes": 111358,
+    "purpose": "原站压缩配图"
+  },
+  {
+    "path": "02_assets/optimized/ABUIABAEGAAg5uro1AYoiP-8_AYwlA84qgY.webp",
+    "bytes": 15428,
+    "purpose": "原站压缩配图"
+  },
+  {
+    "path": "02_assets/optimized/ABUIABAEGAAg68Sx0wYo9PnhmQUw5gk45gk.webp",
+    "bytes": 114226,
+    "purpose": "原站压缩配图"
+  },
+  {
+    "path": "02_assets/optimized/ABUIABAEGAAg68Sx0wYooOm5kgMwhwo4xgk.webp",
+    "bytes": 126780,
+    "purpose": "原站压缩配图"
+  },
+  {
+    "path": "02_assets/optimized/ABUIABAEGAAg6brm0wYowpPWwAIw5gk45gk.webp",
+    "bytes": 71280,
+    "purpose": "原站压缩配图"
+  },
+  {
+    "path": "02_assets/optimized/ABUIABAEGAAg6dyfyQYo_tKZ4AUwoAI48AE.webp",
+    "bytes": 5168,
+    "purpose": "原站压缩配图"
+  },
+  {
+    "path": "02_assets/optimized/ABUIABAEGAAg6NyfyQYogLSpxAIwlAI45wE.webp",
+    "bytes": 5246,
+    "purpose": "原站压缩配图"
+  },
+  {
+    "path": "02_assets/optimized/ABUIABAEGAAg6NyfyQYojK_8zwMwmgI45wE.webp",
+    "bytes": 6116,
+    "purpose": "原站压缩配图"
+  },
+  {
+    "path": "02_assets/optimized/ABUIABAEGAAg6o-q0wYoqu_3iwcw5gk45gk.webp",
+    "bytes": 266730,
+    "purpose": "原站压缩配图"
+  },
+  {
+    "path": "02_assets/optimized/ABUIABAEGAAg6ti3tAYo2PSKnwIwoAY4oAY.webp",
+    "bytes": 27100,
+    "purpose": "原站压缩配图"
+  },
+  {
+    "path": "02_assets/optimized/ABUIABAEGAAg74rm0wYo-M7QgAQw5gk45gk.webp",
+    "bytes": 98876,
+    "purpose": "原站压缩配图"
+  },
+  {
+    "path": "02_assets/optimized/ABUIABAEGAAg786ytAYohfqh1gQwpgE4ywE.png",
+    "bytes": 25486,
+    "purpose": "原站压缩配图"
+  },
+  {
+    "path": "02_assets/optimized/ABUIABAEGAAg78Gx0wYohp2UjgMw5gk45gk.webp",
+    "bytes": 96254,
+    "purpose": "原站压缩配图"
+  },
+  {
+    "path": "02_assets/optimized/ABUIABAEGAAg78Gx0wYoro-m0wMw5gk45gk.webp",
+    "bytes": 181160,
+    "purpose": "原站压缩配图"
+  },
+  {
+    "path": "02_assets/optimized/ABUIABAEGAAg78Ox0wYouZKSxQIw5gk45gk.webp",
+    "bytes": 203470,
+    "purpose": "原站压缩配图"
+  },
+  {
+    "path": "02_assets/optimized/ABUIABAEGAAg78Sx0wYo0q-SsQUw5gk45gk.webp",
+    "bytes": 103790,
+    "purpose": "原站压缩配图"
+  },
+  {
+    "path": "02_assets/optimized/ABUIABAEGAAg78Sx0wYo1e6HWzDmCTjmCQ.webp",
+    "bytes": 99108,
+    "purpose": "原站压缩配图"
+  },
+  {
+    "path": "02_assets/optimized/ABUIABAEGAAg7MSx0wYo1I_WjAYw5gk45gk.webp",
+    "bytes": 97434,
+    "purpose": "原站压缩配图"
+  },
+  {
+    "path": "02_assets/optimized/ABUIABAEGAAg7sGx0wYo4IK34QMw5gk45gk.webp",
+    "bytes": 196870,
+    "purpose": "原站压缩配图"
+  },
+  {
+    "path": "02_assets/optimized/ABUIABAEGAAg7sGx0wYokPKnNTDmCTjmCQ.webp",
+    "bytes": 238744,
+    "purpose": "原站压缩配图"
+  },
+  {
+    "path": "02_assets/optimized/ABUIABAEGAAg7uKfyQYohpqaZTCqFTj-Cw.webp",
+    "bytes": 45176,
+    "purpose": "原站压缩配图"
+  },
+  {
+    "path": "02_assets/optimized/ABUIABAEGAAg88Ox0wYo0MuP6wcw5gk45gk.webp",
+    "bytes": 208604,
+    "purpose": "原站压缩配图"
+  },
+  {
+    "path": "02_assets/optimized/ABUIABAEGAAg8djl0wYokLiN_QUw5gk45gk.webp",
+    "bytes": 388494,
+    "purpose": "原站压缩配图"
+  },
+  {
+    "path": "02_assets/optimized/ABUIABAEGAAg8I-q0wYo9OiBgAEw5gk45gk.webp",
+    "bytes": 174138,
+    "purpose": "原站压缩配图"
+  },
+  {
+    "path": "02_assets/optimized/ABUIABAEGAAg8J38tAYokOq-pwcwoAY4oAY.webp",
+    "bytes": 7134,
+    "purpose": "原站压缩配图"
+  },
+  {
+    "path": "02_assets/optimized/ABUIABAEGAAg8MGx0wYo0KTG4QMw5gk45gk.webp",
+    "bytes": 121802,
+    "purpose": "原站压缩配图"
+  },
+  {
+    "path": "02_assets/optimized/ABUIABAEGAAg8MOx0wYo8N_6hAUw5gk45gk.webp",
+    "bytes": 247492,
+    "purpose": "原站压缩配图"
+  },
+  {
+    "path": "02_assets/optimized/ABUIABAEGAAg8ovm0wYo7M6d5AQw5gk45gk.webp",
+    "bytes": 183486,
+    "purpose": "原站压缩配图"
+  },
+  {
+    "path": "02_assets/optimized/ABUIABAEGAAg8Pfk0wYomMrb7gQwtQ441AY.webp",
+    "bytes": 178842,
+    "purpose": "原站压缩配图"
+  },
+  {
+    "path": "02_assets/optimized/ABUIABAEGAAg8pLm0wYoxPfyfjDmCTjmCQ.webp",
+    "bytes": 194726,
+    "purpose": "原站压缩配图"
+  },
+  {
+    "path": "02_assets/optimized/ABUIABAEGAAg8sOx0wYouq3Y_AEw5gk45gk.webp",
+    "bytes": 154168,
+    "purpose": "原站压缩配图"
+  },
+  {
+    "path": "02_assets/optimized/ABUIABAEGAAg8sOx0wYozONyMOYJOOYJ.webp",
+    "bytes": 199528,
+    "purpose": "原站压缩配图"
+  },
+  {
+    "path": "02_assets/optimized/ABUIABAEGAAg96S0yQYos8bVigEwsAk4sAk.png",
+    "bytes": 34365,
+    "purpose": "原站压缩配图"
+  },
+  {
+    "path": "02_assets/optimized/ABUIABAEGAAg9MGx0wYogL-eywEw5gk45gk.webp",
+    "bytes": 168680,
+    "purpose": "原站压缩配图"
+  },
+  {
+    "path": "02_assets/optimized/ABUIABAEGAAg9oG0yQYopcrpPjCjCDicBQ.webp",
+    "bytes": 38102,
+    "purpose": "原站压缩配图"
+  },
+  {
+    "path": "02_assets/optimized/ABUIABAEGAAg_7_x0wYon9SVjgIw5gk45gk.webp",
+    "bytes": 146300,
+    "purpose": "原站压缩配图"
+  },
+  {
+    "path": "02_assets/optimized/ABUIABAEGAAg_9mVyQYo0rCfQDC3AjjCAw.webp",
+    "bytes": 5972,
+    "purpose": "原站压缩配图"
+  },
+  {
+    "path": "02_assets/optimized/ABUIABAEGAAg_b_x0wYo7-OmuwQw5gk45gk.webp",
+    "bytes": 193554,
+    "purpose": "原站压缩配图"
+  },
+  {
+    "path": "02_assets/optimized/ABUIABAEGAAg_L_x0wYo1PX09wEw5gk45gk.webp",
+    "bytes": 152386,
+    "purpose": "原站压缩配图"
+  },
+  {
+    "path": "02_assets/optimized/ABUIABAEGAAg_L_x0wYogOPmowQwhAc4hAc.png",
+    "bytes": 916381,
+    "purpose": "原站压缩配图"
+  },
+  {
+    "path": "02_assets/optimized/ABUIABAEGAAg_NO0yQYo7e6LxgMwsAk4sAk.png",
+    "bytes": 51116,
+    "purpose": "原站压缩配图"
+  },
+  {
+    "path": "02_assets/optimized/ABUIABAEGAAg_pvr0wYo_NHlwwMw5gk45gk.webp",
+    "bytes": 166816,
+    "purpose": "原站压缩配图"
+  },
+  {
+    "path": "02_assets/optimized/ABUIABAEGAAg_r_x0wYovJj0cTDmCTjmCQ.webp",
+    "bytes": 246524,
+    "purpose": "原站压缩配图"
+  },
+  {
+    "path": "02_assets/optimized/ABUIABAEGAAgg7j8tAYooeboxwQwoAY4oAY.webp",
+    "bytes": 28302,
+    "purpose": "原站压缩配图"
+  },
+  {
+    "path": "02_assets/optimized/ABUIABAEGAAggpPm0wYo4omLoAEw5gk45gk.webp",
+    "bytes": 165202,
+    "purpose": "原站压缩配图"
+  },
+  {
+    "path": "02_assets/optimized/ABUIABAEGAAggq7q0wYo09D95wEw5gk45gk.webp",
+    "bytes": 219938,
+    "purpose": "原站压缩配图"
+  },
+  {
+    "path": "02_assets/optimized/ABUIABAEGAAgh9-V0wYoqLPYyAMw8AE4yAE.webp",
+    "bytes": 6702,
+    "purpose": "原站压缩配图"
+  },
+  {
+    "path": "02_assets/optimized/ABUIABAEGAAghdq3tAYo4tHr1AMwoAY4oAY.webp",
+    "bytes": 6016,
+    "purpose": "原站压缩配图"
+  },
+  {
+    "path": "02_assets/optimized/ABUIABAEGAAghL-R0wYo4JXuqgUw8AE4yAE.png",
+    "bytes": 85905,
+    "purpose": "原站压缩配图"
+  },
+  {
+    "path": "02_assets/optimized/ABUIABAEGAAghLvm0wYo-Kr-ywIw5gk45gk.webp",
+    "bytes": 171624,
+    "purpose": "原站压缩配图"
+  },
+  {
+    "path": "02_assets/optimized/ABUIABAEGAAghPWBtQYoo5mNkAQwvQk4mwU.webp",
+    "bytes": 59890,
+    "purpose": "原站压缩配图"
+  },
+  {
+    "path": "02_assets/optimized/ABUIABAEGAAgi4vm0wYolNLR-AIw5gk45gk.webp",
+    "bytes": 96062,
+    "purpose": "原站压缩配图"
+  },
+  {
+    "path": "02_assets/optimized/ABUIABAEGAAgia7q0wYot-m29QIw5gk45gk.webp",
+    "bytes": 168856,
+    "purpose": "原站压缩配图"
+  },
+  {
+    "path": "02_assets/optimized/ABUIABAEGAAgibOx0wYo4O-7JzDmCTjmCQ.webp",
+    "bytes": 207464,
+    "purpose": "原站压缩配图"
+  },
+  {
+    "path": "02_assets/optimized/ABUIABAEGAAgibOx0wYoq-iLqgIw5gk45gk.webp",
+    "bytes": 164230,
+    "purpose": "原站压缩配图"
+  },
+  {
+    "path": "02_assets/optimized/ABUIABAEGAAgidnl0wYo_LDXwAMw5gk45gk.webp",
+    "bytes": 152902,
+    "purpose": "原站压缩配图"
+  },
+  {
+    "path": "02_assets/optimized/ABUIABAEGAAgiLOx0wYolqDrYDDmCTjmCQ.webp",
+    "bytes": 135866,
+    "purpose": "原站压缩配图"
+  },
+  {
+    "path": "02_assets/optimized/ABUIABAEGAAgiPOw0wYo0JSnmAYwgA842AQ.png",
+    "bytes": 781661,
+    "purpose": "原站压缩配图"
+  },
+  {
+    "path": "02_assets/optimized/ABUIABAEGAAgirOx0wYoqrGcEzDmCTjmCQ.webp",
+    "bytes": 217222,
+    "purpose": "原站压缩配图"
+  },
+  {
+    "path": "02_assets/optimized/ABUIABAEGAAgitmVyQYoidaw4AEwuwI4xQM.webp",
+    "bytes": 9460,
+    "purpose": "原站压缩配图"
+  },
+  {
+    "path": "02_assets/optimized/ABUIABAEGAAgj7Ox0wYoq4KUMDDmCTjmCQ.webp",
+    "bytes": 170678,
+    "purpose": "原站压缩配图"
+  },
+  {
+    "path": "02_assets/optimized/ABUIABAEGAAgj7vm0wYoyuimoQYw5gk45gk.webp",
+    "bytes": 163862,
+    "purpose": "原站压缩配图"
+  },
+  {
+    "path": "02_assets/optimized/ABUIABAEGAAgja7q0wYo_cmf3wQw5gk45gk.webp",
+    "bytes": 412314,
+    "purpose": "原站压缩配图"
+  },
+  {
+    "path": "02_assets/optimized/ABUIABAEGAAgjpPm0wYo4vSrtwEw5gk45gk.webp",
+    "bytes": 80678,
+    "purpose": "原站压缩配图"
+  },
+  {
+    "path": "02_assets/optimized/ABUIABAEGAAgk5-q0wYouJ2rpwMw5gk45gk.webp",
+    "bytes": 171154,
+    "purpose": "原站压缩配图"
+  },
+  {
+    "path": "02_assets/optimized/ABUIABAEGAAgk6ix0wYolpWGUDDmCTjmCQ.webp",
+    "bytes": 65664,
+    "purpose": "原站压缩配图"
+  },
+  {
+    "path": "02_assets/optimized/ABUIABAEGAAgk6mx0wYo163clQYw5gk45gk.webp",
+    "bytes": 185178,
+    "purpose": "原站压缩配图"
+  },
+  {
+    "path": "02_assets/optimized/ABUIABAEGAAgk6mx0wYogIKDigYw5gk45gk.webp",
+    "bytes": 75402,
+    "purpose": "原站压缩配图"
+  },
+  {
+    "path": "02_assets/optimized/ABUIABAEGAAgk8W1yQYo6YTv5gQwlwg4lwU.webp",
+    "bytes": 47896,
+    "purpose": "原站压缩配图"
+  },
+  {
+    "path": "02_assets/optimized/ABUIABAEGAAgkamx0wYomJ_LMDDmCTjmCQ.webp",
+    "bytes": 80372,
+    "purpose": "原站压缩配图"
+  },
+  {
+    "path": "02_assets/optimized/ABUIABAEGAAgkbSUyQYoyMPv2gEwqhU4-ws.webp",
+    "bytes": 73514,
+    "purpose": "原站压缩配图"
+  },
+  {
+    "path": "02_assets/optimized/ABUIABAEGAAgkKmx0wYoiKSFuQEw5gk45gk.webp",
+    "bytes": 125426,
+    "purpose": "原站压缩配图"
+  },
+  {
+    "path": "02_assets/optimized/ABUIABAEGAAgkO3p0wYo8Lbo-wMw5gk45gk.webp",
+    "bytes": 230466,
+    "purpose": "原站压缩配图"
+  },
+  {
+    "path": "02_assets/optimized/ABUIABAEGAAgl4zF0wYovqeFjAcw5gk45gk.webp",
+    "bytes": 289216,
+    "purpose": "原站压缩配图"
+  },
+  {
+    "path": "02_assets/optimized/ABUIABAEGAAgl4zF0wYoxcfA0QMw5gk45gk.webp",
+    "bytes": 184308,
+    "purpose": "原站压缩配图"
+  },
+  {
+    "path": "02_assets/optimized/ABUIABAEGAAglaix0wYowtO4_AQw5gk45gk.webp",
+    "bytes": 115524,
+    "purpose": "原站压缩配图"
+  },
+  {
+    "path": "02_assets/optimized/ABUIABAEGAAglbP8tAYo79GC6wIwoAY4oAY.webp",
+    "bytes": 27580,
+    "purpose": "原站压缩配图"
+  },
+  {
+    "path": "02_assets/optimized/ABUIABAEGAAgler9tAYotNnL5AMw9AM40AU.webp",
+    "bytes": 23602,
+    "purpose": "原站压缩配图"
+  },
+  {
+    "path": "02_assets/optimized/ABUIABAEGAAglIzF0wYovPbJgQYw5gk45gk.webp",
+    "bytes": 208990,
+    "purpose": "原站压缩配图"
+  },
+  {
+    "path": "02_assets/optimized/ABUIABAEGAAglK7q0wYoipHswwUw5gk45gk.webp",
+    "bytes": 258944,
+    "purpose": "原站压缩配图"
+  },
+  {
+    "path": "02_assets/optimized/ABUIABAEGAAglKix0wYok-OEOTDmCTjmCQ.webp",
+    "bytes": 48092,
+    "purpose": "原站压缩配图"
+  },
+  {
+    "path": "02_assets/optimized/ABUIABAEGAAglKix0wYokOG63gUw5gk45gk.webp",
+    "bytes": 163210,
+    "purpose": "原站压缩配图"
+  },
+  {
+    "path": "02_assets/optimized/ABUIABAEGAAglovm0wYomIPg6QQw5gk45gk.webp",
+    "bytes": 87672,
+    "purpose": "原站压缩配图"
+  },
+  {
+    "path": "02_assets/optimized/ABUIABAEGAAglqix0wYovIWbygIw5gk45gk.webp",
+    "bytes": 156150,
+    "purpose": "原站压缩配图"
+  },
+  {
+    "path": "02_assets/optimized/ABUIABAEGAAglu3p0wYom82O9gUw5gk45gk.webp",
+    "bytes": 260850,
+    "purpose": "原站压缩配图"
+  },
+  {
+    "path": "02_assets/optimized/ABUIABAEGAAglYzF0wYoiuO91AQw5gk45gk.webp",
+    "bytes": 181854,
+    "purpose": "原站压缩配图"
+  },
+  {
+    "path": "02_assets/optimized/ABUIABAEGAAglYzF0wYok57wnAIw5gk45gk.webp",
+    "bytes": 68574,
+    "purpose": "原站压缩配图"
+  },
+  {
+    "path": "02_assets/optimized/ABUIABAEGAAgm5-q0wYo59KfowEw_go44gg.webp",
+    "bytes": 177622,
+    "purpose": "原站压缩配图"
+  },
+  {
+    "path": "02_assets/optimized/ABUIABAEGAAgm_3p0wYolvXQowQw5gk45gk.webp",
+    "bytes": 79326,
+    "purpose": "原站压缩配图"
+  },
+  {
+    "path": "02_assets/optimized/ABUIABAEGAAgmd_BtQYoluGA3AMwgA842AQ.png",
+    "bytes": 797462,
+    "purpose": "原站压缩配图"
+  },
+  {
+    "path": "02_assets/optimized/ABUIABAEGAAgmfqzygYokMCp4wMw3As43As.webp",
+    "bytes": 151902,
+    "purpose": "原站压缩配图"
+  },
+  {
+    "path": "02_assets/optimized/ABUIABAEGAAgmfqzygYoyLabAjDcCzikCw.webp",
+    "bytes": 179320,
+    "purpose": "原站压缩配图"
+  },
+  {
+    "path": "02_assets/optimized/ABUIABAEGAAgmNnl0wYo2IP13gYw5gk45gk.webp",
+    "bytes": 88722,
+    "purpose": "原站压缩配图"
+  },
+  {
+    "path": "02_assets/optimized/ABUIABAEGAAgmPqzygYo2ouhkgcw3As43As.webp",
+    "bytes": 164848,
+    "purpose": "原站压缩配图"
+  },
+  {
+    "path": "02_assets/optimized/ABUIABAEGAAgmpukyQYo0JLb-QcwqhU4-ws.webp",
+    "bytes": 55408,
+    "purpose": "原站压缩配图"
+  },
+  {
+    "path": "02_assets/optimized/ABUIABAEGAAgmq7q0wYohoaNpwIw5gk45gk.webp",
+    "bytes": 240334,
+    "purpose": "原站压缩配图"
+  },
+  {
+    "path": "02_assets/optimized/ABUIABAEGAAgmvv6yAYo2u_l3wQwzAg44wM.webp",
+    "bytes": 87978,
+    "purpose": "原站压缩配图"
+  },
+  {
+    "path": "02_assets/optimized/ABUIABAEGAAgn7Sx0wYorM7MjAcw5gk45gk.webp",
+    "bytes": 86304,
+    "purpose": "原站压缩配图"
+  },
+  {
+    "path": "02_assets/optimized/ABUIABAEGAAgn7vm0wYohrGf_QQw5gk45gk.webp",
+    "bytes": 167994,
+    "purpose": "原站压缩配图"
+  },
+  {
+    "path": "02_assets/optimized/ABUIABAEGAAgnb2x0wYo5evN_QEw5gk45gk.webp",
+    "bytes": 67386,
+    "purpose": "原站压缩配图"
+  },
+  {
+    "path": "02_assets/optimized/ABUIABAEGAAgnb2x0wYosNaE-AQw5gk45gk.webp",
+    "bytes": 116262,
+    "purpose": "原站压缩配图"
+  },
+  {
+    "path": "02_assets/optimized/ABUIABAEGAAgnbSx0wYowKnz8gIw5gk45gk.webp",
+    "bytes": 34136,
+    "purpose": "原站压缩配图"
+  },
+  {
+    "path": "02_assets/optimized/ABUIABAEGAAgnL2x0wYok7bR1AEw5gk45gk.webp",
+    "bytes": 292670,
+    "purpose": "原站压缩配图"
+  },
+  {
+    "path": "02_assets/optimized/ABUIABAEGAAgnLSx0wYogI2E3QMw5gk45gk.webp",
+    "bytes": 98476,
+    "purpose": "原站压缩配图"
+  },
+  {
+    "path": "02_assets/optimized/ABUIABAEGAAgnP2fyQYopu6A_wEw6wk4_AM.webp",
+    "bytes": 71686,
+    "purpose": "原站压缩配图"
+  },
+  {
+    "path": "02_assets/optimized/ABUIABAEGAAgnrSx0wYo7fTU2gUw5gk45gk.webp",
+    "bytes": 59188,
+    "purpose": "原站压缩配图"
+  },
+  {
+    "path": "02_assets/optimized/ABUIABAEGAAgnrSx0wYov7eJ4AYw5gk45gk.webp",
+    "bytes": 101152,
+    "purpose": "原站压缩配图"
+  },
+  {
+    "path": "02_assets/optimized/ABUIABAEGAAgo_3p0wYo-YC5vQUw5gk45gk.webp",
+    "bytes": 158128,
+    "purpose": "原站压缩配图"
+  },
+  {
+    "path": "02_assets/optimized/ABUIABAEGAAgoL2x0wYo0Nfd_gIw5gk45gk.webp",
+    "bytes": 78386,
+    "purpose": "原站压缩配图"
+  },
+  {
+    "path": "02_assets/optimized/ABUIABAEGAAgoL2x0wYolKzk0wUw5gk45gk.webp",
+    "bytes": 311870,
+    "purpose": "原站压缩配图"
+  },
+  {
+    "path": "02_assets/optimized/ABUIABAEGAAgp5-q0wYooMb24wUw5gk45gk.webp",
+    "bytes": 127588,
+    "purpose": "原站压缩配图"
+  },
+  {
+    "path": "02_assets/optimized/ABUIABAEGAAgpc-w0wYovIC75Acw5gk45gk.webp",
+    "bytes": 213006,
+    "purpose": "原站压缩配图"
+  },
+  {
+    "path": "02_assets/optimized/ABUIABAEGAAgpIvm0wYotqHXtAMw5gk45gk.webp",
+    "bytes": 118678,
+    "purpose": "原站压缩配图"
+  },
+  {
+    "path": "02_assets/optimized/ABUIABAEGAAgpur9tAYomI7Ltgcw9AM40AU.webp",
+    "bytes": 45882,
+    "purpose": "原站压缩配图"
+  },
+  {
+    "path": "02_assets/optimized/ABUIABAEGAAgpYb6yAYo2N-ukQUwgBA4gBA.webp",
+    "bytes": 101612,
+    "purpose": "原站压缩配图"
+  },
+  {
+    "path": "02_assets/optimized/ABUIABAEGAAgqJ78tAYo-6nF3wEwsAk43As.webp",
+    "bytes": 78100,
+    "purpose": "原站压缩配图"
+  },
+  {
+    "path": "02_assets/optimized/ABUIABAEGAAgqJ78tAYo_NfgxwcwsAk4sQs.webp",
+    "bytes": 70686,
+    "purpose": "原站压缩配图"
+  },
+  {
+    "path": "02_assets/optimized/ABUIABAEGAAgqJ78tAYolquJ3gYwsAk43As.webp",
+    "bytes": 79780,
+    "purpose": "原站压缩配图"
+  },
+  {
+    "path": "02_assets/optimized/ABUIABAEGAAgqJ78tAYoupWL3AQwsAk43As.webp",
+    "bytes": 96530,
+    "purpose": "原站压缩配图"
+  },
+  {
+    "path": "02_assets/optimized/ABUIABAEGAAgqJ78tAYox6SKzQQwsAk43As.webp",
+    "bytes": 71126,
+    "purpose": "原站压缩配图"
+  },
+  {
+    "path": "02_assets/optimized/ABUIABAEGAAgqu3p0wYo8r7B3wYw5gk45gk.webp",
+    "bytes": 134338,
+    "purpose": "原站压缩配图"
+  },
+  {
+    "path": "02_assets/optimized/ABUIABAEGAAgr8Kx0wYo4s_OqgUw5gk45gk.webp",
+    "bytes": 146934,
+    "purpose": "原站压缩配图"
+  },
+  {
+    "path": "02_assets/optimized/ABUIABAEGAAgrcKx0wYo1LOYqgMw5gk45gk.webp",
+    "bytes": 147386,
+    "purpose": "原站压缩配图"
+  },
+  {
+    "path": "02_assets/optimized/ABUIABAEGAAgrKeVyQYomKeomwUwswc4lgQ.webp",
+    "bytes": 59106,
+    "purpose": "原站压缩配图"
+  },
+  {
+    "path": "02_assets/optimized/ABUIABAEGAAgrKO5tAYo7PbwfTCwAziOAg.png",
+    "bytes": 128663,
+    "purpose": "原站压缩配图"
+  },
+  {
+    "path": "02_assets/optimized/ABUIABAEGAAgrLLCtAYoxPzm-wQwsAM4jgI.png",
+    "bytes": 110599,
+    "purpose": "原站压缩配图"
+  },
+  {
+    "path": "02_assets/optimized/ABUIABAEGAAgrNnl0wYo8OKgiQMw5gk45gk.webp",
+    "bytes": 121076,
+    "purpose": "原站压缩配图"
+  },
+  {
+    "path": "02_assets/optimized/ABUIABAEGAAgssKx0wYovpOTTjDmCTjmCQ.webp",
+    "bytes": 148200,
+    "purpose": "原站压缩配图"
+  },
+  {
+    "path": "02_assets/optimized/ABUIABAEGAAgtdv8tAYovL66_AUwgA842AQ.png",
+    "bytes": 812798,
+    "purpose": "原站压缩配图"
+  },
+  {
+    "path": "02_assets/optimized/ABUIABAEGAAgtev9tAYogO7ikQYw9AM40AU.webp",
+    "bytes": 23800,
+    "purpose": "原站压缩配图"
+  },
+  {
+    "path": "02_assets/optimized/ABUIABAEGAAgtMC1yQYorPzj6QIwoAY4oAY.png",
+    "bytes": 439346,
+    "purpose": "原站压缩配图"
+  },
+  {
+    "path": "02_assets/optimized/ABUIABAEGAAgtOr9tAYokZeKtAMw9AM40AU.webp",
+    "bytes": 44726,
+    "purpose": "原站压缩配图"
+  },
+  {
+    "path": "02_assets/optimized/ABUIABAEGAAgtpzR0wYozLzS0Acw8AE4yAE.webp",
+    "bytes": 11404,
+    "purpose": "原站压缩配图"
+  },
+  {
+    "path": "02_assets/optimized/ABUIABAEGAAgtrvm0wYomq74rAQw5gk45gk.webp",
+    "bytes": 164362,
+    "purpose": "原站压缩配图"
+  },
+  {
+    "path": "02_assets/optimized/ABUIABAEGAAgu-6kyQYo9ZKe9wUwgBA4gBA.webp",
+    "bytes": 246448,
+    "purpose": "原站压缩配图"
+  },
+  {
+    "path": "02_assets/optimized/ABUIABAEGAAgudK0yQYojMWSsQcwsAk4sAk.png",
+    "bytes": 38005,
+    "purpose": "原站压缩配图"
+  },
+  {
+    "path": "02_assets/optimized/ABUIABAEGAAgv5Lm0wYoufG8XjDmCTjmCQ.webp",
+    "bytes": 16416,
+    "purpose": "原站压缩配图"
+  },
+  {
+    "path": "02_assets/optimized/ABUIABAEGAAgv7vm0wYo0L6-3gcw5gk45gk.webp",
+    "bytes": 113992,
+    "purpose": "原站压缩配图"
+  },
+  {
+    "path": "02_assets/optimized/ABUIABAEGAAgv8zw0wYoxdKe3gUw5gk45gk.webp",
+    "bytes": 156388,
+    "purpose": "原站压缩配图"
+  },
+  {
+    "path": "02_assets/optimized/ABUIABAEGAAgven4tAYojf-krwEw0wo41AM.webp",
+    "bytes": 40298,
+    "purpose": "原站压缩配图"
+  },
+  {
+    "path": "02_assets/optimized/ABUIABAEGAAgvO6ZyQYoutWIyAQwgBA4gBA.webp",
+    "bytes": 658452,
+    "purpose": "原站压缩配图"
+  },
+  {
+    "path": "02_assets/optimized/ABUIABAEGAAgvP3k0wYoh_ie9AcwtA441QY.webp",
+    "bytes": 118448,
+    "purpose": "原站压缩配图"
+  },
+  {
+    "path": "02_assets/optimized/ABUIABAEGAAgvrTCtAYohv7-7AUwsAM4jgI.png",
+    "bytes": 163964,
+    "purpose": "原站压缩配图"
+  },
+  {
+    "path": "02_assets/optimized/ABUIABAEGAAgwdmVyQYopqiP5QQwuwI4ywM.webp",
+    "bytes": 17050,
+    "purpose": "原站压缩配图"
+  },
+  {
+    "path": "02_assets/optimized/ABUIABAEGAAgwdq3tAYo5p6c5wIwoAY4oAY.webp",
+    "bytes": 15414,
+    "purpose": "原站压缩配图"
+  },
+  {
+    "path": "02_assets/optimized/ABUIABAEGAAgwLGUyQYokv-cJjDMEziIDQ.webp",
+    "bytes": 64798,
+    "purpose": "原站压缩配图"
+  },
+  {
+    "path": "02_assets/optimized/ABUIABAEGAAgx8Cx0wYojczSOzDmCTjmCQ.webp",
+    "bytes": 46638,
+    "purpose": "原站压缩配图"
+  },
+  {
+    "path": "02_assets/optimized/ABUIABAEGAAgx8Cx0wYotoGhogcw5gk45gk.webp",
+    "bytes": 90350,
+    "purpose": "原站压缩配图"
+  },
+  {
+    "path": "02_assets/optimized/ABUIABAEGAAgxcCx0wYooPX-4gQw5gk45gk.webp",
+    "bytes": 109074,
+    "purpose": "原站压缩配图"
+  },
+  {
+    "path": "02_assets/optimized/ABUIABAEGAAgxMCx0wYo4LOwzAMw5gk45gk.webp",
+    "bytes": 47876,
+    "purpose": "原站压缩配图"
+  },
+  {
+    "path": "02_assets/optimized/ABUIABAEGAAgxsCx0wYovp3BGDDmCTjmCQ.webp",
+    "bytes": 131620,
+    "purpose": "原站压缩配图"
+  },
+  {
+    "path": "02_assets/optimized/ABUIABAEGAAgy7Sx0wYo5snSHTDmCTjmCQ.webp",
+    "bytes": 85820,
+    "purpose": "原站压缩配图"
+  },
+  {
+    "path": "02_assets/optimized/ABUIABAEGAAgybSx0wYo-vbFrgIw5gk45gk.webp",
+    "bytes": 71590,
+    "purpose": "原站压缩配图"
+  },
+  {
+    "path": "02_assets/optimized/ABUIABAEGAAgybSx0wYo6tzhqgIw5gk45gk.webp",
+    "bytes": 105964,
+    "purpose": "原站压缩配图"
+  },
+  {
+    "path": "02_assets/optimized/ABUIABAEGAAgyrSx0wYooODn_AMwhAc4hAc.webp",
+    "bytes": 50888,
+    "purpose": "原站压缩配图"
+  },
+  {
+    "path": "02_assets/optimized/ABUIABAEGAAgz-63tAYopuy8wQIwgA842AQ.webp",
+    "bytes": 58744,
+    "purpose": "原站压缩配图"
+  },
+  {
+    "path": "02_assets/optimized/ABUIABAEGAAgz-fk0wYo29jwuQQwtQ441AY.webp",
+    "bytes": 154782,
+    "purpose": "原站压缩配图"
+  },
+  {
+    "path": "02_assets/optimized/ABUIABAEGAAgzLSx0wYo5NuKzwEw5gk45gk.webp",
+    "bytes": 208512,
+    "purpose": "原站压缩配图"
+  },
+  {
+    "path": "02_assets/optimized/ABUIABAEGAAgzO6ZyQYo2KP36QYwjwU43wM.png",
+    "bytes": 312245,
+    "purpose": "原站压缩配图"
+  },
+  {
+    "path": "02_assets/optimized/ABUIABAEGAAgzpLm0wYo3Nzq5AUw5gk45gk.webp",
+    "bytes": 67974,
+    "purpose": "原站压缩配图"
+  },
+  {
+    "path": "02_assets/optimized/brand.webp",
+    "bytes": 108390,
+    "purpose": "原站压缩配图"
+  },
+  {
+    "path": "02_assets/optimized/logo.webp",
+    "bytes": 6662,
+    "purpose": "原站压缩配图"
+  },
+  {
+    "path": "02_assets/optimized/neck.webp",
+    "bytes": 245818,
+    "purpose": "原站压缩配图"
+  },
+  {
+    "path": "03_prototype/scenes.js",
+    "bytes": 11452,
+    "purpose": "原型页面与交互样式"
+  },
+  {
+    "path": "03_prototype/styles.css",
+    "bytes": 16135,
+    "purpose": "原型页面与交互样式"
+  },
+  {
+    "path": "03_prototype/tokens.css",
+    "bytes": 128,
+    "purpose": "原型页面与交互样式"
+  },
+  {
+    "path": "03_prototype/产品与服务.html",
+    "bytes": 45601,
+    "purpose": "原型页面与交互样式"
+  },
+  {
+    "path": "03_prototype/产品详情.html",
+    "bytes": 4118,
+    "purpose": "原型页面与交互样式"
+  },
+  {
+    "path": "03_prototype/关于我们.html",
+    "bytes": 4076,
+    "purpose": "原型页面与交互样式"
+  },
+  {
+    "path": "03_prototype/合作案例.html",
+    "bytes": 8376,
+    "purpose": "原型页面与交互样式"
+  },
+  {
+    "path": "03_prototype/移动首页.html",
+    "bytes": 31747,
+    "purpose": "原型页面与交互样式"
+  },
+  {
+    "path": "03_prototype/视觉规范.html",
+    "bytes": 3967,
+    "purpose": "原型页面与交互样式"
+  },
+  {
+    "path": "03_prototype/首页.html",
+    "bytes": 31735,
+    "purpose": "原型页面与交互样式"
+  },
+  {
+    "path": "04_export/产品与服务.png",
+    "bytes": 1230550,
+    "purpose": "静态画板"
+  },
+  {
+    "path": "04_export/产品与服务.svg",
+    "bytes": 2963014,
+    "purpose": "静态画板"
+  },
+  {
+    "path": "04_export/产品详情.png",
+    "bytes": 1642632,
+    "purpose": "静态画板"
+  },
+  {
+    "path": "04_export/产品详情.svg",
+    "bytes": 4263233,
+    "purpose": "静态画板"
+  },
+  {
+    "path": "04_export/关于我们.png",
+    "bytes": 1407064,
+    "purpose": "静态画板"
+  },
+  {
+    "path": "04_export/关于我们.svg",
+    "bytes": 3530686,
+    "purpose": "静态画板"
+  },
+  {
+    "path": "04_export/合作案例.png",
+    "bytes": 6469206,
+    "purpose": "静态画板"
+  },
+  {
+    "path": "04_export/合作案例.svg",
+    "bytes": 16419993,
+    "purpose": "静态画板"
+  },
+  {
+    "path": "04_export/移动首页.png",
+    "bytes": 710565,
+    "purpose": "静态画板"
+  },
+  {
+    "path": "04_export/移动首页.svg",
+    "bytes": 2022946,
+    "purpose": "静态画板"
+  },
+  {
+    "path": "04_export/视觉规范.png",
+    "bytes": 226077,
+    "purpose": "静态画板"
+  },
+  {
+    "path": "04_export/视觉规范.svg",
+    "bytes": 294254,
+    "purpose": "静态画板"
+  },
+  {
+    "path": "04_export/首页.png",
+    "bytes": 1684916,
+    "purpose": "静态画板"
+  },
+  {
+    "path": "04_export/首页.svg",
+    "bytes": 3068442,
+    "purpose": "静态画板"
+  },
+  {
+    "path": "04_export/plain_svg/产品与服务.svg",
+    "bytes": 2985892,
+    "purpose": "Figma 组装素材"
+  },
+  {
+    "path": "04_export/plain_svg/产品详情.svg",
+    "bytes": 4273272,
+    "purpose": "Figma 组装素材"
+  },
+  {
+    "path": "04_export/plain_svg/关于我们.svg",
+    "bytes": 3541124,
+    "purpose": "Figma 组装素材"
+  },
+  {
+    "path": "04_export/plain_svg/合作案例.svg",
+    "bytes": 16444609,
+    "purpose": "Figma 组装素材"
+  },
+  {
+    "path": "04_export/plain_svg/移动首页.svg",
+    "bytes": 2030445,
+    "purpose": "Figma 组装素材"
+  },
+  {
+    "path": "04_export/plain_svg/视觉规范.svg",
+    "bytes": 302500,
+    "purpose": "Figma 组装素材"
+  },
+  {
+    "path": "04_export/plain_svg/首页.svg",
+    "bytes": 3075240,
+    "purpose": "Figma 组装素材"
+  },
+  {
+    "path": "05_screenshots/产品与服务.png",
+    "bytes": 1230550,
+    "purpose": "整页视觉核对"
+  },
+  {
+    "path": "05_screenshots/产品详情.png",
+    "bytes": 1642632,
+    "purpose": "整页视觉核对"
+  },
+  {
+    "path": "05_screenshots/关于我们.png",
+    "bytes": 1407064,
+    "purpose": "整页视觉核对"
+  },
+  {
+    "path": "05_screenshots/合作案例.png",
+    "bytes": 6469206,
+    "purpose": "整页视觉核对"
+  },
+  {
+    "path": "05_screenshots/移动首页.png",
+    "bytes": 710565,
+    "purpose": "整页视觉核对"
+  },
+  {
+    "path": "05_screenshots/视觉规范.png",
+    "bytes": 226077,
+    "purpose": "整页视觉核对"
+  },
+  {
+    "path": "05_screenshots/首页.png",
+    "bytes": 1684916,
+    "purpose": "整页视觉核对"
+  },
+  {
+    "path": "README.md",
+    "bytes": 6016,
+    "purpose": "交付与修改流程"
+  },
+  {
+    "path": "调研.md",
+    "bytes": 109602,
+    "purpose": "内容与素材来源"
+  },
+  {
+    "path": "验证记录.md",
+    "bytes": 10328,
+    "purpose": "验收证据"
+  },
+  {
+    "path": "manifest.json",
+    "bytes": 46480,
+    "purpose": "交付清单"
+  }
+]
