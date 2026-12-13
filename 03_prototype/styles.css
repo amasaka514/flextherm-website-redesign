@@ -8,11 +8,11 @@ header{height:104px;overflow:hidden}
 header nav{gap:52px;margin-left:-52px;font-size:16px}
 .locale{font-size:14px;font-weight:bold}
 .showcase{height:600px;background:#070504;color:white;position:relative;overflow:hidden;isolation:isolate}
-.thermal{position:absolute;right:0;top:0;width:62.5%;height:100%;overflow:hidden}
+.rail{position:absolute;right:0;top:0;width:62.5%;height:100%;overflow:hidden}
 .stories{position:absolute;left:7%;top:95px;width:43%;height:390px}
-.story,.scene{opacity:0;visibility:hidden;transition:opacity .65s,visibility .65s,transform .85s}
+.story{opacity:0;visibility:hidden;transition:opacity .65s,visibility .65s,transform .85s}
 .story{position:absolute;inset:0;transform:translateY(12px)}
-.story.active,.scene.active{opacity:1;visibility:visible;transform:translateY(0)}
+.story.active{opacity:1;visibility:visible;transform:translateY(0)}
 .story small{color:#ffa65c;letter-spacing:2.5px;margin-bottom:25px}
 .story h1{font-size:clamp(54px,5.2vw,84px);letter-spacing:-.058em;line-height:1.01}
 .story em{color:#ff761a}
@@ -48,7 +48,7 @@ header nav{gap:52px;margin-left:-52px;font-size:16px}
 .mobile .story h1{font-size:46px}
 .mobile .story small{font-size:11px;margin-bottom:14px}
 .mobile .story p{font-size:15px;width:100%;margin:14px 0 18px}
-.mobile .thermal{width:445px;height:297px;top:279px;right:-27px;mask-image:linear-gradient(transparent,#000 14%)}
+.mobile .rail{width:445px;height:297px;top:279px;right:-27px;mask-image:linear-gradient(transparent,#000 14%)}
 .mobile .switches{bottom:14px;left:20px;gap:16px}
 @media(prefers-reduced-motion:reduce){.showcase *{animation:none!important;transition:none!important}}
 .runner{animation:orbit 9s linear infinite}
@@ -58,22 +58,69 @@ header nav{gap:52px;margin-left:-52px;font-size:16px}
 @keyframes stack{50%{transform:translateY(var(--lift))}}
 @keyframes orbit{to{stroke-dashoffset:-1412}}
 @keyframes warm{0%{stroke-dashoffset:16;opacity:0}35%{opacity:.85}100%{stroke-dashoffset:-75;opacity:0}}
-.mobile .thermal{width:100%;right:0;height:auto;top:308px}
+.mobile .rail{width:100%;right:0;height:auto;top:308px}
 .mobile .stories{width:calc(100% - 40px)}
 .mobile .showcase{height:630px}
 @media(min-width:701px) and (max-width:1439px){
- body:not(.mobile) .thermal{width:62.5%;height:auto}
+ body:not(.mobile) .rail{width:62.5%;height:auto}
  body:not(.mobile) .story h1{font-size:5.3vw}
  body:not(.mobile) header{padding:0 5%}
  body:not(.mobile) header nav{gap:3vw;margin-left:0}
 }
-@media(min-width:1441px){.thermal{width:900px;right:calc((100% - 1440px)/2)}.stories,.switches{left:calc((100% - 1240px)/2)}}
+@media(min-width:1441px){.rail{width:900px;right:calc((100% - 1440px)/2)}.stories,.switches{left:calc((100% - 1240px)/2)}}
 @media(max-width:700px){
  .mobile{width:100%;max-width:100%}
- .mobile .thermal{max-width:450px;left:50%;transform:translateX(-50%)}
+ .mobile .rail{max-width:450px;left:50%;transform:translateX(-50%)}
  .mobile .showcase{height:calc(370px + min(66.67vw,300px))}
  .mobile .story h1{font-size:min(11.8vw,46px)}
  .mobile .switches{gap:3vw}
  .mobile header nav{font-size:min(3.35vw,14px)}
 }
 @media(max-width:350px){.switches span{width:20px}.switches [aria-pressed=true] span{width:46px}}
+/* The original banners share one 900 × 600 projection. */
+.rail{position:absolute;aspect-ratio:3/2;isolation:isolate;overflow:hidden;touch-action:pan-y}
+.thermal{display:block;width:100%;height:100%}
+.thermal .scene,.thermal .scene.active{visibility:visible;transition:none}
+.thermal .scene:not(.active){filter:saturate(.78)}
+.side{position:absolute;top:22%;height:64%;width:13%;padding:0;display:grid;place-items:center;border:0;color:white;background:none;cursor:pointer;touch-action:pan-y}
+.prev{left:0}.next{right:0}
+.side span{display:flex;align-items:center;justify-content:center;padding-bottom:5px;width:46px;height:46px;border-radius:50%;border:1px solid #ffffff70;background:#130b07c9;font:36px/1 Arial;transition:background .2s,border-color .2s,scale .2s}
+.side:hover span,.side:focus-visible span{background:#ce4900;border-color:#ffa659;scale:1.08}
+.side:focus-visible{outline:0}
+.mobile .side span{width:36px;height:36px;font-size:29px}
+.haze{pointer-events:none;mix-blend-mode:screen;opacity:.52}
+.haze path{animation:heatRise 4s linear infinite;opacity:0;stroke-linecap:round}
+@keyframes heatRise{0%{opacity:0;transform:translate(0,40px)}18%{opacity:.68;transform:translate(6px,7px)}48%{opacity:.34;transform:translate(-7px,-38px)}78%{opacity:.11;transform:translate(5px,-90px)}100%{opacity:0;transform:translate(-4px,-132px)}}
+.showcase+.show{position:relative;background:white;box-shadow:0 -20px 48px #0002}
+.showcase~section{position:relative}
+.showcase~section:not(.light,.dark){background:white}
+
+.showcase~section .prod img{translate:0 var(--float,0px)}
+.showcase~section:not(.dark)>.g{translate:0 var(--cards,0px)}
+.showcase~section.dark .step{translate:0 var(--float,0px)}
+@media(min-width:701px) and (max-width:1100px){
+ body:not(.mobile) .showcase{height:500px}
+ body:not(.mobile) .stories{top:60px;left:5%;width:39%}
+ body:not(.mobile) .story p{font-size:16px}
+ body:not(.mobile) .switches{left:5%;bottom:20px;gap:10px}
+ body:not(.mobile) .rail{top:50%;translate:0 -50%;mask-image:linear-gradient(transparent,#000 9%)}
+}
+@media(prefers-reduced-motion:reduce){.haze{display:none}}
+
+.stories{pointer-events:none}
+.story.active a{pointer-events:auto}
+.story h1{font-size:clamp(52px,4.85vw,74px)}
+.story p{max-width:390px}
+.thermal{mask-image:linear-gradient(90deg,transparent,#000 8%,#000 97%,#000b)}
+.mobile .thermal{mask-image:none}
+.showcase~footer,.showcase~aside{position:relative}
+.showcase~section .prod img{max-width:100%}
+@media(min-width:701px) and (max-width:1439px){
+ body:not(.mobile) .story h1{font-size:4.8vw}
+ body:not(.mobile) .story p{width:72%}
+}
+@media(min-width:701px) and (max-width:1100px){
+ body:not(.mobile) .story p{width:85%}
+}
+@media(min-width:1441px){.thermal{mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent)}}
+.showcase.offscreen *{animation-play-state:paused!important}
