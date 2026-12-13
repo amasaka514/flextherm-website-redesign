@@ -1,0 +1,48 @@
+/* The observer only hides pending elements when scripting is available. */
+:root{--rise:14px;--bar:104px;scroll-padding-top:var(--bar)}
+.mobile{--rise:7px}
+@media(max-width:700px){:root{--rise:7px;--bar:116px}}
+@keyframes enter{from{opacity:0;transform:translateY(var(--rise))}to{opacity:1;transform:none}}
+.showcase:is(.still,.offscreen) .enter{animation-play-state:running!important}
+.waiting{opacity:0}
+.enter{animation:enter var(--duration,440ms) ease-out var(--delay,0ms) backwards}
+.waiting:focus-within,.enter:focus-within{opacity:1;animation:none}
+
+header{position:sticky;top:0;z-index:20;background:white}
+header.scrolled{background:rgb(255 255 255 / 92%);backdrop-filter:blur(12px);box-shadow:inset 0 -1px var(--line)}
+nav a{position:relative}
+nav a:not(.on):hover{border-color:transparent}
+nav a:not(.on)::after{content:"";position:absolute;inset:auto 0 -3px;height:3px;background:var(--heat);transform:scaleX(0);transform-origin:left;transition:transform 180ms ease-out}
+nav a:is(:hover,:focus-visible)::after{transform:scaleX(1)}
+
+article:has(.prod){position:relative;transition:transform 360ms ease-out}
+article:has(.prod)::before{content:"";position:absolute;inset:0;pointer-events:none;box-shadow:0 10px 24px #0002;opacity:0;transition:opacity 360ms ease-out}
+.prod{overflow:hidden}
+.prod img{transition:transform 360ms ease-out}
+@media(hover:hover) and (prefers-reduced-motion:no-preference){
+ article:has(.prod):hover{transform:translateY(-3px)}
+ article:hover .prod img{transform:scale(1.04)}
+}
+article:hover::before{opacity:1}
+
+:is(.btn,.input,button,.g5 [role=button]){transition:transform 180ms ease-out,opacity 180ms ease-out}
+:is(.btn,.input,button,.g5 [role=button]):hover{opacity:.92}
+:is(.btn,.input,button,.g5 [role=button]):focus-visible{outline:2px solid var(--heat);outline-offset:3px;opacity:.94}
+:is(.btn,.input,button,.g5 [role=button]):active{opacity:.78}
+@media(prefers-reduced-motion:no-preference){
+ :is(.btn,button):hover{transform:translateY(-1px)}
+ :is(.btn,button):active,.input:active{transform:scale(.985)}
+}
+input.input{width:100%;font:inherit;text-align:left;border-radius:0}
+.detail .g5 img{cursor:pointer}
+.detail .g2>div:first-child{position:relative}
+.detail .g2>div:first-child>img{aspect-ratio:1;object-fit:contain}
+.gallery-old{position:absolute;inset:0 0 auto;pointer-events:none;animation:fade-out 200ms ease-in-out forwards}
+@keyframes fade-out{to{opacity:0}}
+@media(prefers-reduced-motion:reduce){
+ @keyframes fade-in{from{opacity:0}to{opacity:1}}
+ .enter,.showcase .enter,#collection .enter{animation:fade-in 160ms ease-out backwards!important}
+ nav a:not(.on)::after{transform:none;opacity:0;transition:opacity 180ms ease-out}
+ nav a:is(:hover,:focus-visible)::after{opacity:1}
+ .side:hover span,.ignition:is(:hover,:focus-visible) .chip{transform:none}
+}
