@@ -10,9 +10,9 @@ header nav{gap:52px;margin-left:-52px;font-size:16px}
 .showcase{height:600px;background:#070504;color:white;position:relative;overflow:hidden;isolation:isolate}
 .rail{position:absolute;right:0;top:0;width:62.5%;height:100%;overflow:hidden}
 .stories{position:absolute;left:7%;top:95px;width:43%;height:390px}
-.story{opacity:0;visibility:hidden;transition:opacity .65s,visibility .65s,transform .85s}
-.story{position:absolute;inset:0;transform:translateY(12px)}
-.story.active{opacity:1;visibility:visible;transform:translateY(0)}
+.story{opacity:0;visibility:hidden;transition:none}
+.story{position:absolute;inset:0}
+.story.active{opacity:1;visibility:visible}
 .story small{color:#ffa65c;letter-spacing:2.5px;margin-bottom:25px}
 .story h1{font-size:clamp(54px,5.2vw,84px);letter-spacing:-.058em;line-height:1.01}
 .story em{color:#ff761a}
@@ -28,10 +28,10 @@ header nav{gap:52px;margin-left:-52px;font-size:16px}
 .switches button:hover{color:#ff9140}
 .layer,.parallax{transform-box:fill-box;transform-origin:center}
 .parallax{transition:transform .65s ease-out;transform:translate(var(--dx,0px),var(--dy,0px))}
-.active .film{filter:drop-shadow(0 3px 7px #ff5000);animation:floatFilm 4s ease-in-out infinite}
-.active .hand{animation:reach 4s ease-in-out infinite}
-.active .bed,.active .mat{animation:radiate 3s ease-in-out infinite}
-.active .person,.active .pets{transform-origin:bottom center;animation:breathe 4s ease-in-out infinite}
+.scene .film{filter:drop-shadow(0 3px 7px #ff5000);animation:floatFilm 4s ease-in-out infinite}
+.scene .hand{animation:reach 4s ease-in-out infinite}
+.scene .bed,.scene .mat{animation:radiate 3s ease-in-out infinite}
+.scene .person,.scene .pets{transform-origin:bottom center;animation:breathe 4s ease-in-out infinite}
 .sparks circle{animation:rise 4.8s linear infinite}
 @keyframes rise{0%{opacity:0;transform:translateY(40px)}35%{opacity:.85}100%{opacity:0;transform:translateY(-125px)}}
 @keyframes floatFilm{50%{transform:translateY(-8px) rotate(-1.4deg);filter:drop-shadow(0 6px 16px #ff6b09)}}
@@ -186,3 +186,14 @@ header nav{gap:52px;margin-left:-52px;font-size:16px}
  body:not(.mobile) .switches{bottom:80px!important}
 }
 .bridge .ignition{min-width:168px}.bridge .chip{margin:auto}.bridge.active .ignition span{opacity:0}.bridge.active:hover .ignition span{opacity:1}
+
+/* The prompt sleeps between pulses and retires after activation. */
+@media (prefers-reduced-motion:no-preference){
+ .bridge:not(.active) .ignition:not(:hover):not(:focus-visible) .chip{
+   animation:chipHint 4.8s ease-in-out infinite;
+ }
+}
+@keyframes chipHint{
+ 0%,64%,100%{filter:brightness(.88) drop-shadow(0 9px 18px #64240138) drop-shadow(0 0 7px #ff760035)}
+ 81%{filter:brightness(1.28) drop-shadow(0 9px 18px #64240148) drop-shadow(0 0 25px #ff7900d9)}
+}

@@ -11,6 +11,9 @@ function schedule(){
 }
 // The far scene travels behind the active pair, fading at the midpoint.
 const rail=hero.querySelector('.rail');
+const lights=[...rail.querySelectorAll('.ambient')];
+const heatLayers=[...rail.querySelectorAll('.heated')];
+const embers=rail.querySelectorAll('.sparks');
 
 let frame, destination=0, position=0;
 function arrange(t){
@@ -19,15 +22,21 @@ function arrange(t){
     const distance=Math.abs(offset);
     const amount=Math.min(1,distance);
     const story=stories[j];
-    story.style.visibility=distance<.96?'visible':'hidden';
-    story.style.opacity=Math.max(0,1-distance*2.03);
-    story.style.transform='translateX('+(offset*55)+'%) scale('+(1-.17*amount)+')';
-    story.querySelector('.specs').style.translate=(offset*12)+'% 0';
+    // Keep the copy anchored while the entire optical assembly travels.
+    const fade=Math.max(0,1-distance*2);
+    story.style.opacity=fade*fade*(3-2*fade);
+    story.style.visibility=fade>0?'visible':'hidden';
+    lights[j].setAttribute('opacity',1-amount*amount*(3-2*amount));
+    if(j===0){
+      const edge=Math.min(1,amount*4);
+      heatLayers[0].style.maskImage=edge?'linear-gradient(to bottom,transparent '+(edge*3)+'%,black '+(edge*24)+'%)':'none';
+    }
+    const angle=5*Math.sin(Math.PI*Math.max(-1,Math.min(1,offset)));
     const shrink=[1,.73,.81][j]-(.36*amount);
     const lateral=[495,535,525][j]*offset;
     const depth=amount*amount;
     const y=([0,38,23][j])*(1-amount)+28*amount;
-    node.setAttribute('transform','translate('+(450+lateral)+' '+(300+y)+') scale('+shrink+' '+(shrink*(1+.09*depth))+') translate(-450 -300)');
+    node.setAttribute('transform','translate('+(450+lateral)+' '+(300+y)+') rotate('+angle+') scale('+shrink+' '+(shrink*(1+.09*depth))+') translate(-450 -300)');
     node.setAttribute('opacity',Math.max(0,1-.49*amount-1.3*Math.max(0,distance-1)));
   });
 }
@@ -123,7 +132,7 @@ function camera(){
   rail.style.translate='0 '+(-progress*rect.height*.07-(innerWidth>700&&innerWidth<=1100&&!document.body.classList.contains('mobile')?rail.offsetHeight/2:0))+'px';
   rail.style.scale=1-progress*.14;
   rail.style.opacity=1-progress*.57;
-  hero.querySelector('.sparks').style.translate='0 '+progress*90+'px';
+  embers.forEach(el=>el.style.translate='0 '+progress*90+'px');
   chapters.forEach((section,index)=>{
     const box=bounds[index];
     const phase=motion.matches||!scrollY?0:Math.max(-1,Math.min(1,(box.top+box.height/2-view/2)/((view+box.height)/2)));
@@ -144,7 +153,7 @@ camera();
 // A moving displacement field refracts existing pixels. Neutral grey gives zero displacement.
 function installRefraction(){
   const svg=rail.querySelector('svg');
-  const layer=svg.querySelector('.parallax');
+
   const ns='http://www.w3.org/2000/svg';
   const filter=document.createElementNS(ns,'filter');
   const put=(node,attrs)=>{for(const [k,v] of Object.entries(attrs))node.setAttribute(k,v);return node};
@@ -176,10 +185,14 @@ function installRefraction(){
     if(!paused&&!motion.matches&&!hero.classList.contains('offscreen')){
       if(now-previous>40){
         offset.setAttribute('dy',-(now*.046%600));
-        if(!layer.hasAttribute('filter'))layer.setAttribute('filter','url(#refract)');
+        heatLayers.forEach((layer,j)=>{
+          const strength=Number(lights[j].getAttribute('opacity'));
+          if(strength>0 && !layer.hasAttribute('filter'))layer.setAttribute('filter','url(#refract)');
+          if(!strength && layer.hasAttribute('filter'))layer.removeAttribute('filter');
+        });
         previous=now;
       }
-    }else layer.removeAttribute('filter');
+    }else heatLayers.forEach(layer=>layer.removeAttribute('filter'));
     requestAnimationFrame(tick);
   }
   requestAnimationFrame(tick);
